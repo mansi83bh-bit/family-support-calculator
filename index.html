@@ -33,7 +33,9 @@ label{display:block;font-weight:500;font-size:.93rem;margin:10px 0 4px}
 input[type=number],input[type=text],input[type=tel],select{width:100%;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;background:rgba(255,255,255,.92);color:var(--text)}
 input:focus,select:focus{outline:2px solid var(--gold);border-color:var(--gold);background:#fff}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
-.grid2 label{margin-top:10px}
+.grid2>div{display:flex;flex-direction:column}
+.grid2 label{margin-top:10px;flex:1 1 auto}
+.grid2 input,.grid2 select{height:42px;flex:0 0 auto;margin-top:auto}
 .check{display:flex;gap:9px;align-items:flex-start;background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin-top:8px;cursor:pointer;font-size:.95rem}
 .check input{width:19px;height:19px;margin-top:3px;flex:0 0 auto;accent-color:var(--gold-dark)}
 .check b{display:block;font-weight:700}
