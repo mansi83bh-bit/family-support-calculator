@@ -105,10 +105,10 @@ footer{text-align:center;color:#5a4a28;font-size:.83rem;padding:0 14px 18px}
       <option value="منطقة مجاورة ضمن النطاق">منطقة مجاورة ضمن النطاق</option>
     </select>
     <div class="grid2">
-      <div><label for="totalMembers">عدد أفراد الأسرة</label><input type="number" id="totalMembers" min="1" inputmode="numeric" value="4"></div>
-      <div><label for="workingEarners">عدد العاملين بدخل</label><input type="number" id="workingEarners" min="0" inputmode="numeric" value="1"></div>
-      <div><label for="schoolChildren">عدد الأبناء في المدارس</label><input type="number" id="schoolChildren" min="0" inputmode="numeric" value="2"></div>
-      <div><label for="universityStudents">عدد الطلبة الجامعيين</label><input type="number" id="universityStudents" min="0" inputmode="numeric" value="0"></div>
+      <div><label for="totalMembers">عدد أفراد الأسرة</label><input type="number" id="totalMembers" min="1" inputmode="numeric"></div>
+      <div><label for="workingEarners">عدد العاملين بدخل</label><input type="number" id="workingEarners" min="0" inputmode="numeric"></div>
+      <div><label for="schoolChildren">عدد الأبناء في المدارس</label><input type="number" id="schoolChildren" min="0" inputmode="numeric"></div>
+      <div><label for="universityStudents">عدد الطلبة الجامعيين</label><input type="number" id="universityStudents" min="0" inputmode="numeric"></div>
     </div>
   </section>
 
@@ -117,10 +117,10 @@ footer{text-align:center;color:#5a4a28;font-size:.83rem;padding:0 14px 18px}
     <h2 class="step-title">الدخل الشهري ومصادره</h2>
     <p class="step-desc">بالدينار البحريني، واترك الحقل فارغًا إن لم يوجد.</p>
     <div class="grid2">
-      <div><label for="primarySalary">الراتب أو دخل العمل<span class="hint">مجموع رواتب العاملين بعد الاستقطاعات</span></label><input type="number" id="primarySalary" min="0" inputmode="decimal" placeholder="0"></div>
-      <div><label for="pensionIncome">الراتب التقاعدي</label><input type="number" id="pensionIncome" min="0" inputmode="decimal" placeholder="0"></div>
-      <div><label for="governmentSupport">المساعدات والعلاوات الحكومية<span class="hint">علاوة الغلاء، الضمان، بدل السكن…</span></label><input type="number" id="governmentSupport" min="0" inputmode="decimal" placeholder="0"></div>
-      <div><label for="otherIncome">أي دخل إضافي آخر</label><input type="number" id="otherIncome" min="0" inputmode="decimal" placeholder="0"></div>
+      <div><label for="primarySalary">الراتب أو دخل العمل<span class="hint">مجموع رواتب العاملين بعد الاستقطاعات</span></label><input type="number" id="primarySalary" min="0" inputmode="decimal"></div>
+      <div><label for="pensionIncome">الراتب التقاعدي</label><input type="number" id="pensionIncome" min="0" inputmode="decimal"></div>
+      <div><label for="governmentSupport">المساعدات والعلاوات الحكومية<span class="hint">علاوة الغلاء، الضمان، بدل السكن…</span></label><input type="number" id="governmentSupport" min="0" inputmode="decimal"></div>
+      <div><label for="otherIncome">أي دخل إضافي آخر</label><input type="number" id="otherIncome" min="0" inputmode="decimal"></div>
     </div>
   </section>
 
@@ -138,11 +138,11 @@ footer{text-align:center;color:#5a4a28;font-size:.83rem;padding:0 14px 18px}
     </select>
     <div id="rentWrap" class="hidden">
       <label for="monthlyRentOrInstallment" id="rentLabel">الإيجار الشهري</label>
-      <input type="number" id="monthlyRentOrInstallment" min="0" inputmode="decimal" placeholder="0">
+      <input type="number" id="monthlyRentOrInstallment" min="0" inputmode="decimal">
     </div>
     <div class="grid2">
-      <div><label for="utilitiesCost">فواتير الكهرباء والماء والاتصالات</label><input type="number" id="utilitiesCost" min="0" inputmode="decimal" placeholder="0"></div>
-      <div><label for="medicalOrDebtObligations">التزامات شهرية أخرى<span class="hint">أقساط ديون أو طبية ثابتة</span></label><input type="number" id="medicalOrDebtObligations" min="0" inputmode="decimal" placeholder="0"></div>
+      <div><label for="utilitiesCost">فواتير الكهرباء والماء والاتصالات</label><input type="number" id="utilitiesCost" min="0" inputmode="decimal"></div>
+      <div><label for="medicalOrDebtObligations">التزامات شهرية أخرى<span class="hint">أقساط ديون أو طبية ثابتة</span></label><input type="number" id="medicalOrDebtObligations" min="0" inputmode="decimal"></div>
     </div>
   </section>
 
@@ -154,15 +154,15 @@ footer{text-align:center;color:#5a4a28;font-size:.83rem;padding:0 14px 18px}
     <label class="check"><input type="checkbox" id="hasChronicIllness"><span><b>مرض مزمن أو إعاقة</b><small>حالة تتطلب رعاية أو علاجًا مستمرًا</small></span></label>
     <div class="sub" id="chronicSub">
       <div class="grid2">
-        <div><label for="chronicIllnessCount">عدد الحالات</label><input type="number" id="chronicIllnessCount" min="1" inputmode="numeric" value="1"></div>
-        <div><label for="uncoveredMedicalCost">تكلفة العلاج غير المغطاة (دينار)</label><input type="number" id="uncoveredMedicalCost" min="0" inputmode="decimal" placeholder="0"></div>
+        <div><label for="chronicIllnessCount">عدد الحالات</label><input type="number" id="chronicIllnessCount" min="1" inputmode="numeric"></div>
+        <div><label for="uncoveredMedicalCost">تكلفة العلاج غير المغطاة (دينار)</label><input type="number" id="uncoveredMedicalCost" min="0" inputmode="decimal"></div>
       </div>
     </div>
 
     <label class="check"><input type="checkbox" id="hasOrphans"><span><b>يوجد أيتام في الأسرة</b></span></label>
     <div class="sub" id="orphansSub">
       <label for="orphansCount">عدد الأيتام</label>
-      <input type="number" id="orphansCount" min="1" inputmode="numeric" value="1">
+      <input type="number" id="orphansCount" min="1" inputmode="numeric">
     </div>
 
     <label class="check"><input type="checkbox" id="hasElderlyCare"><span><b>رعاية كبير سن</b><small>كبير سن يحتاج إلى رعاية منزلية</small></span></label>
@@ -170,7 +170,7 @@ footer{text-align:center;color:#5a4a28;font-size:.83rem;padding:0 14px 18px}
     <label class="check"><input type="checkbox" id="hasRecentJobLoss"><span><b>توقف مصدر الدخل مؤخرًا</b><small>فقدان عمل أو توقف راتب</small></span></label>
     <div class="sub" id="jobLossSub">
       <label for="jobLossMonths">منذ كم شهر؟</label>
-      <input type="number" id="jobLossMonths" min="1" inputmode="numeric" value="1">
+      <input type="number" id="jobLossMonths" min="1" inputmode="numeric">
     </div>
 
     <label class="check"><input type="checkbox" id="needsEducationalSupport"><span><b>الحاجة إلى دعم تعليمي</b><small>رسوم أو مستلزمات دراسة للأبناء</small></span></label>
